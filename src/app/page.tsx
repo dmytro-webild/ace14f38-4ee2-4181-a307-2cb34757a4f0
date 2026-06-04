@@ -62,16 +62,16 @@ export default function LandingPage() {
       ]}
       mediaItems={[
         {
-          videoSrc: "https://vm.tiktok.com/ZNR7TLPkU/",          videoAriaLabel: "BETMASTER promotional video"
+          videoSrc: "https://www.tiktok.com/@pufpaoopiyv/video/7638272653941296406?_r=1&_t=ZN-96vtPZCM4yE",          videoAriaLabel: "BETMASTER promotional video"
         },
         {
-          videoSrc: "https://vm.tiktok.com/ZNR7TR2XA/",          videoAriaLabel: "BETMASTER promotional video"
+          videoSrc: "https://www.tiktok.com/@pufpaoopiyv/video/7638376165022977302?_r=1&_t=ZN-96vtc7fI1SM",          videoAriaLabel: "BETMASTER promotional video"
         },
         {
-          videoSrc: "https://vm.tiktok.com/ZNR7THNqA/",          videoAriaLabel: "BETMASTER promotional video"
+          videoSrc: "https://www.tiktok.com/@pufpaoopiyv/video/7621694561785564438?_r=1&_t=ZN-96vtvkvlaQY",          videoAriaLabel: "BETMASTER promotional video"
         },
         {
-          videoSrc: "https://vm.tiktok.com/ZNR7TQRq3/",          videoAriaLabel: "BETMASTER promotional video"
+          videoSrc: "https://www.tiktok.com/@pufpaoopiyv/video/7621691410076552451?_r=1&_t=ZN-96vtzNamrMxL",          videoAriaLabel: "BETMASTER promotional video"
         }
       ]}
     />
