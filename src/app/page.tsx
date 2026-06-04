@@ -62,19 +62,19 @@ export default function LandingPage() {
       ]}
       mediaItems={[
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780607764522-kmpchttk.png?_wi=1",          imageAlt: "BETMASTER promotional image"
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780608390435-svfsz6sn.jpg",          imageAlt: "Sports betting results screenshot"
         },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780607764522-ceeitfc1.jpg?_wi=1",          imageAlt: "BETMASTER promotional image"
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780608390435-sb3jfadl.jpg",          imageAlt: "Professional sports betting results"
         },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780607764522-kmpchttk.png?_wi=2",          imageAlt: "BETMASTER promotional image"
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780608390435-k80r2t5c.jpg",          imageAlt: "Engaging sports betting outcomes"
         },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780607764522-ceeitfc1.jpg?_wi=2",          imageAlt: "BETMASTER promotional image"
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780608390435-lhmezzx4.jpg",          imageAlt: "Winning sports betting slip"
         },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780607764522-kmpchttk.png?_wi=3",          imageAlt: "BETMASTER promotional image"
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780608390435-rr149y6p.jpg",          imageAlt: "High stakes sports betting results"
         }
       ]}
     />
