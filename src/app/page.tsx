@@ -157,7 +157,7 @@ export default function LandingPage() {
         {
           id: "4",          title: "Прозрачни и Доверени!",          quote: "Изплащанията са проверими и незабавни. Без скрити такси, само ясни, постоянни печалби. BETMASTER задава стандарта за почтеност.",          name: "Георги С.",          role: "Финансов Аналитик",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780607927438-ylax0cxq.jpg",          imageAlt: "Digital bank statement showing a large payout"},
         {
-          id: "5",          title: "Елитно Насочване за Сериозни Залагащи!",          quote: "Дълбочината на анализа и експертните насоки тук са несравними. Това не е просто залагане; това е научен подход към печеленето.",          name: "Д-р Виктор К.",          role: "Специалист по Данни",          imageSrc: "http://img.b2bpic.net/free-photo/bearded-senior-male-browsing-tablet_23-2148673419.jpg",          imageAlt: "Man reviewing betting analytics on a tablet"},
+          id: "5",          title: "Елитно Насочване за Сериозни Залагащи!",          quote: "Дълбочината на анализа и експертните насоки тук са несравними. Това не е просто залагане; това е научен подход към печеленето.",          name: "Д-р Виктор К.",          role: "Специалист по Данни",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780608648755-qm9w87fd.jpg",          imageAlt: "Man reviewing betting analytics on a tablet"},
       ]}
       title="Какво казват нашите печеливши клиенти"
       description="Чуйте директно от нашата общност – реални хора, реални резултати. Ние не просто правим прогнози; ние изграждаме семейство от победители."
