@@ -62,17 +62,17 @@ export default function LandingPage() {
       ]}
       mediaItems={[
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780575172590-f6xq8tjn.png",          imageAlt: "BETMASTER team working on analytics"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780575172590-f6xq8tjn.png?_wi=1",          imageAlt: "BETMASTER team working on analytics"},
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780575172590-f6xq8tjn.png",          imageAlt: "BETMASTER team working on analytics"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780575172590-f6xq8tjn.png?_wi=2",          imageAlt: "BETMASTER team working on analytics"},
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780575172590-f6xq8tjn.png",          imageAlt: "BETMASTER team working on analytics"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780575172590-f6xq8tjn.png?_wi=3",          imageAlt: "BETMASTER team working on analytics"},
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780575172590-f6xq8tjn.png",          imageAlt: "BETMASTER team working on analytics"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780575172590-f6xq8tjn.png?_wi=4",          imageAlt: "BETMASTER team working on analytics"},
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780575172590-f6xq8tjn.png",          imageAlt: "BETMASTER team working on analytics"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780575172590-f6xq8tjn.png?_wi=5",          imageAlt: "BETMASTER team working on analytics"},
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780575172590-f6xq8tjn.png",          imageAlt: "BETMASTER team working on analytics"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780575172590-f6xq8tjn.png?_wi=6",          imageAlt: "BETMASTER team working on analytics"},
       ]}
     />
   </div>
