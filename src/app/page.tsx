@@ -45,7 +45,7 @@ export default function LandingPage() {
           name: "Планове",          id: "#pricing"},
       ]}
       button={{
-        text: "ВЗЕМИ МОМЕНТАЛЕН ДОСТЪП ДО TELEGRAM",        href: "https://t.me/betmaster_official"}}
+        text: "ВЗЕМИ МОМЕНТАЛЕН ДОСТЪП ДО TELEGRAM",        href: "https://t.me/+V1M5QNPmfN42YWNk"}}
       brandName="BETMASTER"
     />
   </div>
@@ -58,7 +58,7 @@ export default function LandingPage() {
       description="56 Експерти • Топ 3 Типстъри в Европа • Над 15,000 доволни клиенти. Спри да залагаш на чиста емоция, започни да печелиш с математическа стратегия."
       buttons={[
         {
-          text: "ВЗЕМИ МОМЕНТАЛЕН ДОСТЪП ДО TELEGRAM",          href: "https://t.me/betmaster_official"},
+          text: "ВЗЕМИ МОМЕНТАЛЕН ДОСТЪП ДО TELEGRAM",          href: "https://t.me/+V1M5QNPmfN42YWNk"},
       ]}
       mediaItems={[
         {
