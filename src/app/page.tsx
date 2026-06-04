@@ -148,7 +148,7 @@ export default function LandingPage() {
       useInvertedBackground={true}
       testimonials={[
         {
-          id: "1",          title: "Ненадмината Точност!",          quote: "Прогнозите на BETMASTER са постоянно точни. Откакто се присъединих, печалбите ми скочиха. Наистина най-добрите в Европа!",          name: "Алекс Б.",          role: "Професионален Залагащ",          imageSrc: "http://img.b2bpic.net/free-photo/young-handsome-man-holding-mobile-phone_141793-23015.jpg",          imageAlt: "Happy client Alex B."},
+          id: "1",          title: "Ненадмината Точност!",          quote: "Прогнозите на BETMASTER са постоянно точни. Откакто се присъединих, печалбите ми скочиха. Наистина най-добрите в Европа!",          name: "Алекс Б.",          role: "Професионален Залагащ",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780608856559-ajsl4pbh.jpg",          imageAlt: "Happy client Alex B."},
         {
           id: "2",          title: "Променящи Живота Изплащания!",          quote: "Чатът на общността е пълен с огромни печалби всеки ден. Фиксираните мачове са чисто злато. BETMASTER надмина очакванията!",          name: "Иван Д.",          role: "Доволен Клиент",          imageSrc: "http://img.b2bpic.net/free-photo/front-view-young-businesswoman-strict-clothes-black-jacket-holding-her-phone-white-sign-white-surface_140725-64236.jpg",          imageAlt: "Telegram chat screenshot of winning results"},
         {
