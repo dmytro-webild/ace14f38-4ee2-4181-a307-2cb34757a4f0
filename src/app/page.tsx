@@ -53,7 +53,7 @@ export default function LandingPage() {
   <div id="hero" data-section="hero">
       <HeroBillboardCarousel
       background={{
-        variant: "plain"}}
+        variant: "sparkles-gradient"}}
       title="BETMASTER: Легендите на Балканите в Спортните Анализи"
       description="56 Експерти • Топ 3 Типстъри в Европа • Над 15,000 доволни клиенти. Спри да залагаш на чиста емоция, започни да печелиш с математическа стратегия."
       buttons={[
