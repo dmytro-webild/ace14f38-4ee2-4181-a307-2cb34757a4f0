@@ -62,19 +62,19 @@ export default function LandingPage() {
       ]}
       mediaItems={[
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780587140214-cgohm8ey.jpg",          imageAlt: "BETMASTER promotional image"
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780607764522-kmpchttk.png",          imageAlt: "BETMASTER promotional image"
         },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780587140214-e2k1sol8.jpg",          imageAlt: "BETMASTER promotional image"
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780607764522-ceeitfc1.jpg",          imageAlt: "BETMASTER promotional image"
         },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780587140214-xp2njrwg.jpg",          imageAlt: "BETMASTER promotional image"
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780607764522-kmpchttk.png",          imageAlt: "BETMASTER promotional image"
         },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780587140214-5ukg4b9b.jpg",          imageAlt: "BETMASTER promotional image"
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780607764522-ceeitfc1.jpg",          imageAlt: "BETMASTER promotional image"
         },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780587140214-oxv74ox9.jpg",          imageAlt: "BETMASTER promotional image"
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780607764522-kmpchttk.png",          imageAlt: "BETMASTER promotional image"
         }
       ]}
     />
