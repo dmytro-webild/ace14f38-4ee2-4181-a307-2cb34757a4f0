@@ -62,17 +62,32 @@ export default function LandingPage() {
       ]}
       mediaItems={[
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780575172590-f6xq8tjn.png?_wi=1",          imageAlt: "BETMASTER team working on analytics"},
+          videoSrc: "https://vm.tiktok.com/ZNR73bRaR/",          videoAriaLabel: "BETMASTER promotional video"
+        },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780575172590-f6xq8tjn.png?_wi=2",          imageAlt: "BETMASTER team working on analytics"},
+          videoSrc: "https://vm.tiktok.com/ZNR73crR7/",          videoAriaLabel: "BETMASTER promotional video"
+        },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780575172590-f6xq8tjn.png?_wi=3",          imageAlt: "BETMASTER team working on analytics"},
+          videoSrc: "https://vm.tiktok.com/ZNR7TBdqt/",          videoAriaLabel: "BETMASTER promotional video"
+        },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780575172590-f6xq8tjn.png?_wi=4",          imageAlt: "BETMASTER team working on analytics"},
+          videoSrc: "https://vm.tiktok.com/ZNR7T8Tfe/",          videoAriaLabel: "BETMASTER promotional video"
+        },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780575172590-f6xq8tjn.png?_wi=5",          imageAlt: "BETMASTER team working on analytics"},
+          videoSrc: "https://vm.tiktok.com/ZNR7TjH62/",          videoAriaLabel: "BETMASTER promotional video"
+        },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780575172590-f6xq8tjn.png?_wi=6",          imageAlt: "BETMASTER team working on analytics"},
+          videoSrc: "https://vm.tiktok.com/ZNR7TJwPb/",          videoAriaLabel: "BETMASTER promotional video"
+        },
+        {
+          videoSrc: "https://vm.tiktok.com/ZNR7TRd4R/",          videoAriaLabel: "BETMASTER promotional video"
+        },
+        {
+          videoSrc: "https://vm.tiktok.com/ZNR7TeBHL/",          videoAriaLabel: "BETMASTER promotional video"
+        },
+        {
+          videoSrc: "https://vm.tiktok.com/ZNR73oFa5/",          videoAriaLabel: "BETMASTER promotional video"
+        }
       ]}
     />
   </div>
