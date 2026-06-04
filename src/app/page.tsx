@@ -7,7 +7,7 @@ import FooterBaseReveal from '@/components/sections/footer/FooterBaseReveal';
 import HeroBillboardCarousel from '@/components/sections/hero/HeroBillboardCarousel';
 import MetricCardSeven from '@/components/sections/metrics/MetricCardSeven';
 import NavbarStyleCentered from '@/components/navbar/NavbarStyleCentered/NavbarStyleCentered';
-import PricingCardOne from '@/components/sections/pricing/PricingCardOne';
+import PricingCardEight from '@/components/sections/pricing/PricingCardEight';
 import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
 import TestimonialCardTen from '@/components/sections/testimonial/TestimonialCardTen';
 import TextAbout from '@/components/sections/about/TextAbout';
@@ -161,32 +161,48 @@ export default function LandingPage() {
   </div>
 
   <div id="pricing" data-section="pricing">
-      <PricingCardOne
+      <PricingCardEight
       animationType="slide-up"
       textboxLayout="default"
       useInvertedBackground={false}
+      title="Изберете своя път към върховни печалби"
+      description="Открийте нашите ексклузивни VIP планове, създадени да увеличат вашите печалби с несравнима точност и експертни прозрения. Присъединете се към елита на печелившите днес!"
       plans={[
         {
-          id: "plan-1",          badge: "Базов",          price: "99€",          subtitle: "Цяла седмица VIP",          features: [
-            "Пълен VIP достъп за 7 дни",            "Ежедневни експертни прогнози",            "Стандартни стратегически прозрения"],
+          id: "plan-1",          badge: "Старт",          price: "99€",          subtitle: "Първи стъпки към успеха",          features: [
+            "Пълен VIP достъп за 7 дни",            "Ежедневни експертни прогнози",            "Стандартни стратегически прозрения",            "Приоритетна поддръжка"
+          ],
+          buttons: [
+            { text: "Абонирай се за 99€", href: "https://t.me/betmaster_official" }
+          ]
         },
         {
-          id: "plan-2",          badge: "Премиум",          badgeIcon: Zap,
-          price: "139€",          subtitle: "Цяла седмица VIP + ФИКС / ТОЧЕН (над 15 коефициент ⚡)",          features: [
-            "Всички базови функции",            "ПЛЮС: Ексклузивна прогноза за ФИКСИРАН/Точен Резултат",            "Възможности за високи коефициенти (15+ Коеф.)"],
+          id: "plan-2",          badge: "Напредък",          badgeIcon: Zap,
+          price: "139€",          subtitle: "Ускорете печалбите си",          features: [
+            "Всички функции от план Старт",            "Ексклузивна прогноза за ФИКСИРАН/Точен Резултат",            "Възможности за високи коефициенти (15+ Коеф.)",            "Премиум анализи",            "Личен ментор"
+          ],
+          buttons: [
+            { text: "Абонирай се за 139€", href: "https://t.me/betmaster_official" }
+          ]
         },
         {
-          id: "plan-3",          badge: "Про Месец",          price: "199€",          subtitle: "Цял месец VIP",          features: [
-            "Пълен VIP достъп за 30 дни",            "Ежедневни експертни прогнози",            "Разширени стратегически прозрения"],
+          id: "plan-3",          badge: "Професионален",          price: "199€",          subtitle: "Постоянен месечен успех",          features: [
+            "Всички функции от план Напредък",            "Пълен VIP достъп за 30 дни",            "Ежедневни експертни прогнози",            "Разширени стратегически прозрения",            "Достъп до всички VIP канали"
+          ],
+          buttons: [
+            { text: "Абонирай се за 199€", href: "https://t.me/betmaster_official" }
+          ]
         },
         {
-          id: "plan-4",          badge: "НАЙ-ДОБРА СТОЙНОСТ",          badgeIcon: Star,
-          price: "249€",          subtitle: "GOLD цял месец",          features: [
-            "Всички функции от Про Месец",            "ПЛЮС: 3 прогнози за ФИКСИРАН/Точен Резултат (15+ Коеф.)",            "БЕЗПЛАТНО: Е-книга със Стратегии за Залагане (ТОП 1 в Европа)"],
-        },
+          id: "plan-4",          badge: "Златен План",          badgeIcon: Star,
+          price: "249€",          subtitle: "Пълна доминация",          features: [
+            "Всички функции от план Професионален",            "3 прогнози за ФИКСИРАН/Точен Резултат (15+ Коеф.)",            "БЕЗПЛАТНО: Е-книга със Стратегии за Залагане (ТОП 1 в Европа)",            "Приоритетен достъп до новини",            "24/7 VIP поддръжка"
+          ],
+          buttons: [
+            { text: "Абонирай се за 249€", href: "https://t.me/betmaster_official" }
+          ]
+        }
       ]}
-      title="Изберете своя път към постоянни печалби"
-      description="Изберете плана, който отговаря на вашите амбиции. Независимо дали търсите седмични прозрения или пълен месечен достъп с ексклузивни прогнози за високи коефициенти, BETMASTER има персонализирано решение за вас."
     />
   </div>
 
@@ -203,8 +219,8 @@ export default function LandingPage() {
             {
               label: "Експертиза",              href: "#expertise"},
             {
-              label: "Отзиви",              href: "#testimonials"},
-          ],
+              label: "Отзиви",              href: "#testimonials"}
+          ]
         },
         {
           title: "Услуги",          items: [
@@ -213,19 +229,17 @@ export default function LandingPage() {
             {
               label: "Фикс Мачове",              href: "#pricing"},
             {
-              label: "Стратегии",              href: "#bonus"},
-          ],
+              label: "Стратегии",              href: "#bonus"}
+          ]
         },
         {
           title: "Свържете се",          items: [
             {
-              label: "Telegram",              href: "https://t.me/betmaster_official"},
+              label: "Присъединете се към Telegram",              href: "https://t.me/betmaster_official"},
             {
-              label: "Поддръжка",              href: "mailto:support@betmaster.com"},
-            {
-              label: "Присъедини се",              href: "https://t.me/betmaster_official"},
-          ],
-        },
+              label: "Поддръжка",              href: "mailto:support@betmaster.com"}
+          ]
+        }
       ]}
       copyrightText="© 2024 BETMASTER. Всички права запазени."
     />
