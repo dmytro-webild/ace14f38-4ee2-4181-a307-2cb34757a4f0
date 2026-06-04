@@ -62,17 +62,17 @@ export default function LandingPage() {
       ]}
       mediaItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/process-creating-stand-up-comedy_23-2151058853.jpg",          imageAlt: "BETMASTER sports analytics dashboard"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780575172590-f6xq8tjn.png",          imageAlt: "BETMASTER team working on analytics"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/futuristic-brain-interface_23-2152011753.jpg",          imageAlt: "Hand interacting with holographic betting interface"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780575172590-f6xq8tjn.png",          imageAlt: "BETMASTER team working on analytics"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/basketball-trophy_187299-45875.jpg",          imageAlt: "Multiple screens displaying live sports and betting lines"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780575172590-f6xq8tjn.png",          imageAlt: "BETMASTER team working on analytics"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/3d-male-footballer-figure-with-wireframe-design_1048-11334.jpg",          imageAlt: "Abstract data flow and AI for sports predictions"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780575172590-f6xq8tjn.png",          imageAlt: "BETMASTER team working on analytics"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/business-woman-blonde-excited-girl-holding-trophy-with-red-lipstick-office-outfit_140725-161350.jpg",          imageAlt: "Luxury study with BETMASTER platform and golden trophy"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780575172590-f6xq8tjn.png",          imageAlt: "BETMASTER team working on analytics"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-elegant-guys-looking-smartphone_23-2148299185.jpg",          imageAlt: "BETMASTER mobile app showing a winning bet slip"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780575172590-f6xq8tjn.png",          imageAlt: "BETMASTER team working on analytics"},
       ]}
     />
   </div>
