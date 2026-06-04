@@ -45,7 +45,7 @@ export default function LandingPage() {
           name: "Планове",          id: "#pricing"},
       ]}
       button={{
-        text: "GET INSTANT ACCESS TO TELEGRAM",        href: "https://t.me/betmaster_official"}}
+        text: "ВЗЕМИ МОМЕНТАЛЕН ДОСТЪП ДО TELEGRAM",        href: "https://t.me/betmaster_official"}}
       brandName="BETMASTER"
     />
   </div>
@@ -54,11 +54,11 @@ export default function LandingPage() {
       <HeroBillboardCarousel
       background={{
         variant: "plain"}}
-      title="BETMASTER: The Legends of the Balkans in Sports Analytics"
-      description="56 Experts • Top 3 Tipsters in Europe • Over 15,000 satisfied elite clients. Stop betting on pure emotion, start winning with data-driven strategy."
+      title="BETMASTER: Легендите на Балканите в Спортните Анализи"
+      description="56 Експерти • Топ 3 Типстъри в Европа • Над 15,000 доволни клиенти. Спри да залагаш на чиста емоция, започни да печелиш с математическа стратегия."
       buttons={[
         {
-          text: "GET INSTANT ACCESS TO TELEGRAM",          href: "https://t.me/betmaster_official"},
+          text: "ВЗЕМИ МОМЕНТАЛЕН ДОСТЪП ДО TELEGRAM",          href: "https://t.me/betmaster_official"},
       ]}
       mediaItems={[
         {
@@ -91,14 +91,14 @@ export default function LandingPage() {
       useInvertedBackground={false}
       negativeCard={{
         items: [
-          "Emotional Betting",          "Random Picks",          "Unverified Sources",          "Inconsistent Wins",          "Lack of Strategy",          "High Risk Exposure"],
+          "Залагане на база емоция",          "Случайни избори",          "Непроверени източници",          "Непостоянни печалби",          "Липса на стратегия",          "Висок рисков фактор"],
       }}
       positiveCard={{
         items: [
-          "Data-Driven Insights",          "Expert Analysis",          "Verified Results",          "Consistent Profits",          "Mathematical Strategies",          "Reduced Risk"],
+          "Анализи, базирани на данни",          "Експертен анализ",          "Проверени резултати",          "Постоянни печалби",          "Математически стратегии",          "Намален риск"],
       }}
-      title="Unlock Your Winning Potential with Our Elite Advisory"
-      description="At BETMASTER, we combine advanced data analytics with the unmatched intuition of seasoned experts to give you an undeniable edge. Our strategies are built on precision, not guesswork."
+      title="Отключете печеливш потенциал с нашите елитни съвети"
+      description="В BETMASTER комбинираме напреднали анализи на данни с ненадминатата интуиция на опитни експерти, за да ви дадем неоспоримо предимство. Нашите стратегии са изградени на точност, а не на догадки."
     />
   </div>
 
@@ -109,20 +109,20 @@ export default function LandingPage() {
       useInvertedBackground={true}
       metrics={[
         {
-          id: "m1",          value: "56+",          title: "Elite Experts",          items: [
-            "Years of combined experience",            "Top-tier analysts & tipsters",            "Unrivaled market understanding"],
+          id: "m1",          value: "56+",          title: "Елитни експерти",          items: [
+            "Години комбиниран опит",            "Анализатори и типстъри от най-високо ниво",            "Несравнимо разбиране на пазара"],
         },
         {
-          id: "m2",          value: "Top 3",          title: "European Tipsters",          items: [
-            "Proven track record of accuracy",            "Recognized industry leaders",            "Unmatched prediction consistency"],
+          id: "m2",          value: "Топ 3",          title: "Европейски типстъри",          items: [
+            "Доказан опит в точността",            "Признати лидери в индустрията",            "Несравнима последователност на прогнозите"],
         },
         {
-          id: "m3",          value: "15K+",          title: "Satisfied Clients",          items: [
-            "Growing community of winners",            "High retention & loyalty",            "Achieving financial freedom"],
+          id: "m3",          value: "15K+",          title: "Доволни клиенти",          items: [
+            "Нарастваща общност от победители",            "Висока задръжка и лоялност",            "Постигане на финансова свобода"],
         },
       ]}
-      title="Unyielding Performance & Trust"
-      description="Our commitment to excellence is reflected in the tangible results and the unwavering trust of our elite clientele across Europe. These numbers speak for themselves."
+      title="Непоколебима производителност и доверие"
+      description="Нашият ангажимент към съвършенство е отразен в осезаемите резултати и непоколебимото доверие на нашата елитна клиентела в цяла Европа. Тези числа говорят сами за себе си."
     />
   </div>
 
@@ -131,9 +131,9 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={false}
       names={[
-        "Elite Bettors Group",        "Pro Sports Syndicate",        "European Analytics",        "Winning Edge Partners",        "Global Tipster Network",        "Premier Betting Insights",        "Strategic Plays Inc.",        "Match Predictors LTD"]}
-      title="Trusted by Champions Across the Continent"
-      description="Our unparalleled accuracy and consistent results have earned us the trust and loyalty of serious bettors and industry professionals alike. Join the league of winners who rely on data, not luck."
+        "Група Елитни Залагащи",        "Професионален Спортен Синдикат",        "Европейски Анализи",        "Партньори за Печелившо Предимство",        "Глобална Типстърска Мрежа",        "Премиум Заложни Прозрения",        "Стратегически Игри АД",        "Предсказатели на Мачове ООД"]}
+      title="Доверени от шампиони по целия континент"
+      description="Нашата несравнима точност и постоянни резултати ни спечелиха доверието и лоялността както на сериозни залагащи, така и на професионалисти в индустрията. Присъединете се към лигата на победителите, които разчитат на данни, а не на късмет."
       speed={40}
       showCard={true}
     />
@@ -169,7 +169,7 @@ export default function LandingPage() {
       description="Открийте нашите ексклузивни VIP планове, създадени да увеличат вашите печалби с несравнима точност и експертни прозрения. Присъединете се към елита на печелившите днес!"
       plans={[
         {
-          id: "plan-1",          badge: "Старт",          price: "99€",          subtitle: "Първи стъпки към успеха",          features: [
+          id: "plan-1",          badge: "99€",          price: "",          subtitle: "Цяла седмица VIP",          features: [
             "Пълен VIP достъп за 7 дни",            "Ежедневни експертни прогнози",            "Стандартни стратегически прозрения",            "Приоритетна поддръжка"
           ],
           buttons: [
@@ -177,8 +177,8 @@ export default function LandingPage() {
           ]
         },
         {
-          id: "plan-2",          badge: "Напредък",          badgeIcon: Zap,
-          price: "139€",          subtitle: "Ускорете печалбите си",          features: [
+          id: "plan-2",          badge: "139€",          badgeIcon: Zap,
+          price: "",          subtitle: "Цяла седмица VIP + ФИКС / ТОЧЕН (над 15 коефициент ⚡)",          features: [
             "Всички функции от план Старт",            "Ексклузивна прогноза за ФИКСИРАН/Точен Резултат",            "Възможности за високи коефициенти (15+ Коеф.)",            "Премиум анализи",            "Личен ментор"
           ],
           buttons: [
@@ -186,7 +186,7 @@ export default function LandingPage() {
           ]
         },
         {
-          id: "plan-3",          badge: "Професионален",          price: "199€",          subtitle: "Постоянен месечен успех",          features: [
+          id: "plan-3",          badge: "199€",          price: "",          subtitle: "Цял месец VIP",          features: [
             "Всички функции от план Напредък",            "Пълен VIP достъп за 30 дни",            "Ежедневни експертни прогнози",            "Разширени стратегически прозрения",            "Достъп до всички VIP канали"
           ],
           buttons: [
@@ -194,8 +194,8 @@ export default function LandingPage() {
           ]
         },
         {
-          id: "plan-4",          badge: "Златен План",          badgeIcon: Star,
-          price: "249€",          subtitle: "Пълна доминация",          features: [
+          id: "plan-4",          badge: "249€",          badgeIcon: Star,
+          price: "",          subtitle: "GOLD цял месец (Включва 3 Фикса + Книга за залагане)",          features: [
             "Всички функции от план Професионален",            "3 прогнози за ФИКСИРАН/Точен Резултат (15+ Коеф.)",            "БЕЗПЛАТНО: Е-книга със Стратегии за Залагане (ТОП 1 в Европа)",            "Приоритетен достъп до новини",            "24/7 VIP поддръжка"
           ],
           buttons: [
