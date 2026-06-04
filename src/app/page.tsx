@@ -32,34 +32,20 @@ export default function LandingPage() {
       <NavbarStyleCentered
       navItems={[
         {
-          name: "Начало",
-          id: "#hero",
-        },
+          name: "Начало",          id: "#hero"},
         {
-          name: "Бонус Книга",
-          id: "#bonus",
-        },
+          name: "Бонус Книга",          id: "#bonus"},
         {
-          name: "Експертиза",
-          id: "#expertise",
-        },
+          name: "Експертиза",          id: "#expertise"},
         {
-          name: "Доказателства",
-          id: "#social-proof",
-        },
+          name: "Доказателства",          id: "#social-proof"},
         {
-          name: "Отзиви",
-          id: "#testimonials",
-        },
+          name: "Отзиви",          id: "#testimonials"},
         {
-          name: "Планове",
-          id: "#pricing",
-        },
+          name: "Планове",          id: "#pricing"},
       ]}
       button={{
-        text: "GET INSTANT ACCESS TO TELEGRAM",
-        href: "https://t.me/betmaster_official",
-      }}
+        text: "GET INSTANT ACCESS TO TELEGRAM",        href: "https://t.me/betmaster_official"}}
       brandName="BETMASTER"
     />
   </div>
@@ -67,41 +53,26 @@ export default function LandingPage() {
   <div id="hero" data-section="hero">
       <HeroBillboardCarousel
       background={{
-        variant: "plain",
-      }}
+        variant: "plain"}}
       title="BETMASTER: The Legends of the Balkans in Sports Analytics"
       description="56 Experts • Top 3 Tipsters in Europe • Over 15,000 satisfied elite clients. Stop betting on pure emotion, start winning with data-driven strategy."
       buttons={[
         {
-          text: "GET INSTANT ACCESS TO TELEGRAM",
-          href: "https://t.me/betmaster_official",
-        },
+          text: "GET INSTANT ACCESS TO TELEGRAM",          href: "https://t.me/betmaster_official"},
       ]}
       mediaItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/process-creating-stand-up-comedy_23-2151058853.jpg",
-          imageAlt: "BETMASTER sports analytics dashboard",
-        },
+          imageSrc: "http://img.b2bpic.net/free-photo/process-creating-stand-up-comedy_23-2151058853.jpg",          imageAlt: "BETMASTER sports analytics dashboard"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/futuristic-brain-interface_23-2152011753.jpg",
-          imageAlt: "Hand interacting with holographic betting interface",
-        },
+          imageSrc: "http://img.b2bpic.net/free-photo/futuristic-brain-interface_23-2152011753.jpg",          imageAlt: "Hand interacting with holographic betting interface"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/basketball-trophy_187299-45875.jpg",
-          imageAlt: "Multiple screens displaying live sports and betting lines",
-        },
+          imageSrc: "http://img.b2bpic.net/free-photo/basketball-trophy_187299-45875.jpg",          imageAlt: "Multiple screens displaying live sports and betting lines"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/3d-male-footballer-figure-with-wireframe-design_1048-11334.jpg",
-          imageAlt: "Abstract data flow and AI for sports predictions",
-        },
+          imageSrc: "http://img.b2bpic.net/free-photo/3d-male-footballer-figure-with-wireframe-design_1048-11334.jpg",          imageAlt: "Abstract data flow and AI for sports predictions"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/business-woman-blonde-excited-girl-holding-trophy-with-red-lipstick-office-outfit_140725-161350.jpg",
-          imageAlt: "Luxury study with BETMASTER platform and golden trophy",
-        },
+          imageSrc: "http://img.b2bpic.net/free-photo/business-woman-blonde-excited-girl-holding-trophy-with-red-lipstick-office-outfit_140725-161350.jpg",          imageAlt: "Luxury study with BETMASTER platform and golden trophy"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-elegant-guys-looking-smartphone_23-2148299185.jpg",
-          imageAlt: "BETMASTER mobile app showing a winning bet slip",
-        },
+          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-elegant-guys-looking-smartphone_23-2148299185.jpg",          imageAlt: "BETMASTER mobile app showing a winning bet slip"},
       ]}
     />
   </div>
@@ -120,23 +91,11 @@ export default function LandingPage() {
       useInvertedBackground={false}
       negativeCard={{
         items: [
-          "Emotional Betting",
-          "Random Picks",
-          "Unverified Sources",
-          "Inconsistent Wins",
-          "Lack of Strategy",
-          "High Risk Exposure",
-        ],
+          "Emotional Betting",          "Random Picks",          "Unverified Sources",          "Inconsistent Wins",          "Lack of Strategy",          "High Risk Exposure"],
       }}
       positiveCard={{
         items: [
-          "Data-Driven Insights",
-          "Expert Analysis",
-          "Verified Results",
-          "Consistent Profits",
-          "Mathematical Strategies",
-          "Reduced Risk",
-        ],
+          "Data-Driven Insights",          "Expert Analysis",          "Verified Results",          "Consistent Profits",          "Mathematical Strategies",          "Reduced Risk"],
       }}
       title="Unlock Your Winning Potential with Our Elite Advisory"
       description="At BETMASTER, we combine advanced data analytics with the unmatched intuition of seasoned experts to give you an undeniable edge. Our strategies are built on precision, not guesswork."
@@ -150,34 +109,16 @@ export default function LandingPage() {
       useInvertedBackground={true}
       metrics={[
         {
-          id: "m1",
-          value: "56+",
-          title: "Elite Experts",
-          items: [
-            "Years of combined experience",
-            "Top-tier analysts & tipsters",
-            "Unrivaled market understanding",
-          ],
+          id: "m1",          value: "56+",          title: "Elite Experts",          items: [
+            "Years of combined experience",            "Top-tier analysts & tipsters",            "Unrivaled market understanding"],
         },
         {
-          id: "m2",
-          value: "Top 3",
-          title: "European Tipsters",
-          items: [
-            "Proven track record of accuracy",
-            "Recognized industry leaders",
-            "Unmatched prediction consistency",
-          ],
+          id: "m2",          value: "Top 3",          title: "European Tipsters",          items: [
+            "Proven track record of accuracy",            "Recognized industry leaders",            "Unmatched prediction consistency"],
         },
         {
-          id: "m3",
-          value: "15K+",
-          title: "Satisfied Clients",
-          items: [
-            "Growing community of winners",
-            "High retention & loyalty",
-            "Achieving financial freedom",
-          ],
+          id: "m3",          value: "15K+",          title: "Satisfied Clients",          items: [
+            "Growing community of winners",            "High retention & loyalty",            "Achieving financial freedom"],
         },
       ]}
       title="Unyielding Performance & Trust"
@@ -190,15 +131,7 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={false}
       names={[
-        "Elite Bettors Group",
-        "Pro Sports Syndicate",
-        "European Analytics",
-        "Winning Edge Partners",
-        "Global Tipster Network",
-        "Premier Betting Insights",
-        "Strategic Plays Inc.",
-        "Match Predictors LTD",
-      ]}
+        "Elite Bettors Group",        "Pro Sports Syndicate",        "European Analytics",        "Winning Edge Partners",        "Global Tipster Network",        "Premier Betting Insights",        "Strategic Plays Inc.",        "Match Predictors LTD"]}
       title="Trusted by Champions Across the Continent"
       description="Our unparalleled accuracy and consistent results have earned us the trust and loyalty of serious bettors and industry professionals alike. Join the league of winners who rely on data, not luck."
       speed={40}
@@ -212,53 +145,18 @@ export default function LandingPage() {
       useInvertedBackground={true}
       testimonials={[
         {
-          id: "1",
-          title: "Unmatched Accuracy!",
-          quote: "BETMASTER's predictions are consistently spot-on. I've seen my profits soar since joining. Truly the best in Europe!",
-          name: "Alex B.",
-          role: "Professional Bettor",
-          imageSrc: "http://img.b2bpic.net/free-photo/young-handsome-man-holding-mobile-phone_141793-23015.jpg",
-          imageAlt: "Happy client Alex B.",
-        },
+          id: "1",          title: "Ненадмината Точност!",          quote: "Прогнозите на BETMASTER са постоянно точни. Откакто се присъединих, печалбите ми скочиха. Наистина най-добрите в Европа!",          name: "Алекс Б.",          role: "Професионален Залагащ",          imageSrc: "http://img.b2bpic.net/free-photo/young-handsome-man-holding-mobile-phone_141793-23015.jpg",          imageAlt: "Happy client Alex B."},
         {
-          id: "2",
-          title: "Life-Changing Payouts!",
-          quote: "The community chat is buzzing with massive wins every day. The fixed matches are pure gold. BETMASTER delivered beyond expectations!",
-          name: "Ivan D.",
-          role: "Satisfied Client",
-          imageSrc: "http://img.b2bpic.net/free-photo/front-view-young-businesswoman-strict-clothes-black-jacket-holding-her-phone-white-sign-white-surface_140725-64236.jpg",
-          imageAlt: "Telegram chat screenshot of winning results",
-        },
+          id: "2",          title: "Променящи Живота Изплащания!",          quote: "Чатът на общността е пълен с огромни печалби всеки ден. Фиксираните мачове са чисто злато. BETMASTER надмина очакванията!",          name: "Иван Д.",          role: "Доволен Клиент",          imageSrc: "http://img.b2bpic.net/free-photo/front-view-young-businesswoman-strict-clothes-black-jacket-holding-her-phone-white-sign-white-surface_140725-64236.jpg",          imageAlt: "Telegram chat screenshot of winning results"},
         {
-          id: "3",
-          title: "Emotional Control, Real Wins!",
-          quote: "Their strategy book changed my approach completely. No more emotional bets, just pure data-driven success. My confidence is through the roof!",
-          name: "Elena P.",
-          role: "Strategic Investor",
-          imageSrc: "http://img.b2bpic.net/free-photo/young-redhead-man-feeling-like-champion-raising-hands-up-fist-pump-gesture-shouting-yes-with_1258-173293.jpg",
-          imageAlt: "Client celebrating a big win",
-        },
+          id: "3",          title: "Емоционален Контрол, Реални Печалби!",          quote: "Тяхната книга със стратегии напълно промени подхода ми. Край на емоционалните залози, само чист успех, базиран на данни. Увереността ми е на върха!",          name: "Елена П.",          role: "Стратегически Инвеститор",          imageSrc: "http://img.b2bpic.net/free-photo/young-redhead-man-feeling-like-champion-raising-hands-up-fist-pump-gesture-shouting-yes-with_1258-173293.jpg",          imageAlt: "Client celebrating a big win"},
         {
-          id: "4",
-          title: "Transparent & Trustworthy!",
-          quote: "The payouts are verifiable and instant. No hidden fees, just clear, consistent gains. BETMASTER sets the standard for integrity.",
-          name: "Georgi S.",
-          role: "Financial Analyst",
-          imageSrc: "http://img.b2bpic.net/free-photo/still-life-office-worker-s-personal-items_23-2149371255.jpg",
-          imageAlt: "Digital bank statement showing a large payout",
-        },
+          id: "4",          title: "Прозрачни и Доверени!",          quote: "Изплащанията са проверими и незабавни. Без скрити такси, само ясни, постоянни печалби. BETMASTER задава стандарта за почтеност.",          name: "Георги С.",          role: "Финансов Аналитик",          imageSrc: "http://img.b2bpic.net/free-photo/still-life-office-worker-s-personal-items_23-2149371255.jpg",          imageAlt: "Digital bank statement showing a large payout"},
         {
-          id: "5",
-          title: "Elite Guidance for Serious Bettors!",
-          quote: "The depth of analysis and the expert guidance here are unparalleled. This is not just betting; it's a scientific approach to winning.",
-          name: "Dr. Viktor K.",
-          role: "Data Scientist",
-          imageSrc: "http://img.b2bpic.net/free-photo/bearded-senior-male-browsing-tablet_23-2148673419.jpg",
-          imageAlt: "Man reviewing betting analytics on a tablet",
-        },
+          id: "5",          title: "Елитно Насочване за Сериозни Залагащи!",          quote: "Дълбочината на анализа и експертните насоки тук са несравними. Това не е просто залагане; това е научен подход към печеленето.",          name: "Д-р Виктор К.",          role: "Специалист по Данни",          imageSrc: "http://img.b2bpic.net/free-photo/bearded-senior-male-browsing-tablet_23-2148673419.jpg",          imageAlt: "Man reviewing betting analytics on a tablet"},
       ]}
-      title="КАКВО МИСЛЯТ НАШИТЕ БРАТЯ ЗА НАС"
-      description="Hear directly from our community – real people, real results. We're not just about predictions; we're about building a winning family."
+      title="Какво казват нашите печеливши клиенти"
+      description="Чуйте директно от нашата общност – реални хора, реални резултати. Ние не просто правим прогнози; ние изграждаме семейство от победители."
     />
   </div>
 
@@ -269,54 +167,26 @@ export default function LandingPage() {
       useInvertedBackground={false}
       plans={[
         {
-          id: "plan-1",
-          badge: "Base",
-          price: "99€",
-          subtitle: "Цяла седмица VIP",
-          features: [
-            "Full VIP Access for 7 Days",
-            "Daily Expert Predictions",
-            "Standard Strategy Insights",
-          ],
+          id: "plan-1",          badge: "Базов",          price: "99€",          subtitle: "Цяла седмица VIP",          features: [
+            "Пълен VIP достъп за 7 дни",            "Ежедневни експертни прогнози",            "Стандартни стратегически прозрения"],
         },
         {
-          id: "plan-2",
-          badge: "Premium",
-          badgeIcon: Zap,
-          price: "139€",
-          subtitle: "Цяла седмица VIP + ФИКС / ТОЧЕН (над 15 коефициент ⚡)",
-          features: [
-            "All Base Features",
-            "PLUS: Exclusive FIXED/Correct Score Prediction",
-            "High-Odds Opportunities (15+ Coef)",
-          ],
+          id: "plan-2",          badge: "Премиум",          badgeIcon: Zap,
+          price: "139€",          subtitle: "Цяла седмица VIP + ФИКС / ТОЧЕН (над 15 коефициент ⚡)",          features: [
+            "Всички базови функции",            "ПЛЮС: Ексклузивна прогноза за ФИКСИРАН/Точен Резултат",            "Възможности за високи коефициенти (15+ Коеф.)"],
         },
         {
-          id: "plan-3",
-          badge: "Pro Month",
-          price: "199€",
-          subtitle: "Цял месец VIP",
-          features: [
-            "Full VIP Access for 30 Days",
-            "Daily Expert Predictions",
-            "Advanced Strategy Insights",
-          ],
+          id: "plan-3",          badge: "Про Месец",          price: "199€",          subtitle: "Цял месец VIP",          features: [
+            "Пълен VIP достъп за 30 дни",            "Ежедневни експертни прогнози",            "Разширени стратегически прозрения"],
         },
         {
-          id: "plan-4",
-          badge: "BEST VALUE",
-          badgeIcon: Star,
-          price: "249€",
-          subtitle: "GOLD цял месец",
-          features: [
-            "All Pro Month Features",
-            "PLUS: 3 FIXED/Correct Score Predictions (15+ Coef)",
-            "FREE: Betting Strategy E-Book (TOP 1 in Europe)",
-          ],
+          id: "plan-4",          badge: "НАЙ-ДОБРА СТОЙНОСТ",          badgeIcon: Star,
+          price: "249€",          subtitle: "GOLD цял месец",          features: [
+            "Всички функции от Про Месец",            "ПЛЮС: 3 прогнози за ФИКСИРАН/Точен Резултат (15+ Коеф.)",            "БЕЗПЛАТНО: Е-книга със Стратегии за Залагане (ТОП 1 в Европа)"],
         },
       ]}
-      title="Choose Your Path to Consistent Wins"
-      description="Select the plan that aligns with your ambition. Whether you're looking for weekly insights or comprehensive monthly access with exclusive high-odds predictions, BETMASTER has a tailored solution for you."
+      title="Изберете своя път към постоянни печалби"
+      description="Изберете плана, който отговаря на вашите амбиции. Независимо дали търсите седмични прозрения или пълен месечен достъп с ексклузивни прогнози за високи коефициенти, BETMASTER има персонализирано решение за вас."
     />
   </div>
 
@@ -325,58 +195,35 @@ export default function LandingPage() {
       logoText="BETMASTER"
       columns={[
         {
-          title: "Пътеводител",
-          items: [
+          title: "Пътеводител",          items: [
             {
-              label: "Начало",
-              href: "#hero",
-            },
+              label: "Начало",              href: "#hero"},
             {
-              label: "Бонус Книга",
-              href: "#bonus",
-            },
+              label: "Бонус Книга",              href: "#bonus"},
             {
-              label: "Експертиза",
-              href: "#expertise",
-            },
+              label: "Експертиза",              href: "#expertise"},
             {
-              label: "Отзиви",
-              href: "#testimonials",
-            },
+              label: "Отзиви",              href: "#testimonials"},
           ],
         },
         {
-          title: "Услуги",
-          items: [
+          title: "Услуги",          items: [
             {
-              label: "VIP Абонаменти",
-              href: "#pricing",
-            },
+              label: "VIP Абонаменти",              href: "#pricing"},
             {
-              label: "Фикс Мачове",
-              href: "#pricing",
-            },
+              label: "Фикс Мачове",              href: "#pricing"},
             {
-              label: "Стратегии",
-              href: "#bonus",
-            },
+              label: "Стратегии",              href: "#bonus"},
           ],
         },
         {
-          title: "Свържете се",
-          items: [
+          title: "Свържете се",          items: [
             {
-              label: "Telegram",
-              href: "https://t.me/betmaster_official",
-            },
+              label: "Telegram",              href: "https://t.me/betmaster_official"},
             {
-              label: "Поддръжка",
-              href: "mailto:support@betmaster.com",
-            },
+              label: "Поддръжка",              href: "mailto:support@betmaster.com"},
             {
-              label: "Присъедини се",
-              href: "https://t.me/betmaster_official",
-            },
+              label: "Присъедини се",              href: "https://t.me/betmaster_official"},
           ],
         },
       ]}
