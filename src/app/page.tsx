@@ -186,7 +186,7 @@ export default function LandingPage() {
             "Всички функции от план Старт",            "Ексклузивна прогноза за ФИКСИРАН/Точен Резултат",            "Възможности за високи коефициенти (15+ Коеф.)",            "Премиум анализи",            "Личен ментор"
           ],
           buttons: [
-            { text: "Абонирай се за 139€", href: "https://t.me/betmaster_official" }
+            { text: "Абонирай се за 139€", href: "https://t.me/+hZPYh7dbuoVhYjVk" }
           ]
         },
         {
