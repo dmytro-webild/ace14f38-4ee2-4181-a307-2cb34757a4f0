@@ -177,7 +177,7 @@ export default function LandingPage() {
             "Пълен VIP достъп за 7 дни",            "Ежедневни експертни прогнози",            "Стандартни стратегически прозрения",            "Приоритетна поддръжка"
           ],
           buttons: [
-            { text: "Абонирай се за 99€", href: "https://t.me/betmaster_official" }
+            { text: "Абонирай се за 99€", href: "https://t.me/+hZPYh7dbuoVhYjVk" }
           ]
         },
         {
@@ -194,7 +194,7 @@ export default function LandingPage() {
             "Всички функции от план Напредък",            "Пълен VIP достъп за 30 дни",            "Ежедневни експертни прогнози",            "Разширени стратегически прозрения",            "Достъп до всички VIP канали"
           ],
           buttons: [
-            { text: "Абонирай се за 199€", href: "https://t.me/betmaster_official" }
+            { text: "Абонирай се за 199€", href: "https://t.me/+hZPYh7dbuoVhYjVk" }
           ]
         },
         {
@@ -203,7 +203,7 @@ export default function LandingPage() {
             "Всички функции от план Професионален",            "3 прогнози за ФИКСИРАН/Точен Резултат (15+ Коеф.)",            "БЕЗПЛАТНО: Е-книга със Стратегии за Залагане (ТОП 1 в Европа)",            "Приоритетен достъп до новини",            "24/7 VIP поддръжка"
           ],
           buttons: [
-            { text: "Абонирай се за 249€", href: "https://t.me/betmaster_official" }
+            { text: "Абонирай се за 249€", href: "https://t.me/+hZPYh7dbuoVhYjVk" }
           ]
         }
       ]}
